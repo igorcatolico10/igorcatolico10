@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missão Evangelizar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Menu Screen -->
+    <div id="main-menu" class="screen active">
+        <header>
+            <h1>🌟 Missão Evangelizar 🌟</h1>
+            <p>Evangelize com fé e conhecimento!</p>
+        </header>
+        <main>
+            <button id="play-btn" class="btn-primary">Jogar</button>
+            <button id="profile-btn" class="btn-secondary">Perfil</button>
+            <button id="chat-btn" class="btn-secondary">Chat</button>
+            <button id="ranking-btn" class="btn-secondary">Ranking</button>
+            <button id="exit-btn" class="btn-danger">Sair</button>
+        </main>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen">
+        <header>
+            <button id="back-btn" class="btn-back">< Voltar</button>
+            <h2 id="mission-title">Missão: Catequista</h2>
+            <div id="user-stats">
+                <span>Pontos: <span id="points">0</span></span>
+                <span>Nível: <span id="level">1</span></span>
+            </div>
+        </header>
+        <main>
+            <div id="question-container">
+                <p id="question-text">Pergunta aparecerá aqui...</p>
+                <div id="answers-container"></div>
+            </div>
+            <button id="next-question" class="btn-primary" style="display: none;">Próxima Pergunta</button>
+        </main>
+    </div>
+
+    <!-- Profile Screen -->
+    <div id="profile-screen" class="screen">
+        <header>
+            <button id="profile-back-btn" class="btn-back">< Voltar</button>
+            <h2>Meu Perfil</h2>
+        </header>
+        <main>
+            <div id="profile-info">
+                <p>Nome: <span id="profile-name">Visitante</span></p>
+                <p>Pontos Totais: <span id="total-points">0</span></p>
+                <p>Nível: <span id="profile-level">1</span> - <span id="level-title">Catequista</span></p>
+                <p>Missões Completadas: <span id="missions-completed">0</span></p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Chat Screen -->
+    <div id="chat-screen" class="screen">
+        <header>
+            <button id="chat-back-btn" class="btn-back">< Voltar</button>
+            <h2>Chat com Santos</h2>
+        </header>
+        <main>
+            <div id="chat-messages"></div>
+            <input type="text" id="chat-input" placeholder="Digite sua mensagem...">
+            <button id="send-message">Enviar</button>
+        </main>
+    </div>
+
+    <!-- Ranking Screen -->
+    <div id="ranking-screen" class="screen">
+        <header>
+            <button id="ranking-back-btn" class="btn-back">< Voltar</button>
+            <h2>Ranking Local</h2>
+        </header>
+        <main>
+            <ul id="ranking-list"></ul>
+        </main>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="bg-music" loop>
+        <source src="assets/sounds/hino-catolica.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="correct-sound">
+        <source src="assets/sounds/correct.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="wrong-sound">
+        <source src="assets/sounds/wrong.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+/* Missão Evangelizar - Catholic Theme Styles */
+:root {
+  --primary-purple: #4B0082; /* Indigo purple */
+  --secondary-gold: #DAA520; /* Golden rod */
+  --accent-gold: #FFD700; /* Gold */
+  --white: #FFFFFF;
+  --light-gray: #F5F5F5;
+  --dark-gray: #333333;
+  --success-green: #228B22;
+  --danger-red: #B22222;
+  --font-main: 'Georgia', serif;
+  --font-heading: 'Cinzel', serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background: linear-gradient(135deg, var(--primary-purple), var(--secondary-gold));
+  color: var(--dark-gray);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.screen.active {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px 0;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  font-family: var(--font-heading);
+  color: var(--primary-purple);
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+h1 { font-size: 2.5em; }
+h2 { font-size: 1.8em; }
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-primary, .btn-secondary, .btn-danger, .btn-back {
+  padding: 15px 30px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--font-main);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, var(--accent-gold), var(--secondary-gold));
+  color: var(--primary-purple);
+  box-shadow: 0 4px 15px rgba(218, 165, 32, 0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(218, 165, 32, 0.6);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--primary-purple);
+  border: 2px solid var(--primary-purple);
+}
+
+.btn-secondary:hover {
+  background: var(--primary-purple);
+  color: var(--white);
+}
+
+.btn-danger {
+  background: var(--danger-red);
+  color: var(--white);
+}
+
+.btn-danger:hover {
+  background: #8B0000;
+}
+
+.btn-back {
+  background: none;
+  color: var(--primary-purple);
+  font-size: 1em;
+  padding: 10px 20px;
+  align-self: flex-start;
+}
+
+#user-stats {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  font-weight: bold;
+  color: var(--secondary-gold);
+}
+
+#question-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  max-width: 600px;
+}
+
+#question-text {
+  font-size: 1.4em;
+  margin-bottom: 30px;
+  color: var(--primary-purple);
+}
+
+.answer-btn {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 15px;
+  background: linear-gradient(45deg, var(--white), var(--light-gray));
+  border: 2px solid var(--secondary-gold);
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 1.1em;
+}
+
+.answer-btn:hover {
+  background: var(--secondary-gold);
+  color: var(--primary-purple);
+  transform: scale(1.02);
+}
+
+.answer-btn.correct {
+  background: var(--success-green);
+  color: white;
+}
+
+.answer-btn.wrong {
+  background: var(--danger-red);
+  color: white;
+}
+
+#chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  max-height: 400px;
+}
+
+.chat-message {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.chat-message.user {
+  background: var(--secondary-gold);
+  margin-left: 20%;
+  text-align: right;
+}
+
+.chat-message.saint {
+  background: var(--primary-purple);
+  color: white;
+  margin-right: 20%;
+}
+
+#chat-input {
+  flex: 1;
+  padding: 15px;
+  border: 2px solid var(--primary-purple);
+  border-radius: 25px;
+  font-size: 1.1em;
+  margin-right: 10px;
+}
+
+#profile-info p {
+  font-size: 1.3em;
+  margin: 15px 0;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 15px;
+  border-radius: 15px;
+  border-left: 5px solid var(--accent-gold);
+}
+
+#ranking-list {
+  list-style: none;
+  width: 100%;
+}
+
+#ranking-list li {
+  background: rgba(255, 255, 255, 0.9);
+  margin: 10px 0;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 600px) {
+  .screen {
+    padding: 10px;
+  }
+  
+  h1 { font-size: 2em; }
+  h2 { font-size: 1.5em; }
+  
+  .btn-primary, .btn-secondary, .btn-danger {
+    padding: 12px 24px;
+    font-size: 1em;
+  }
+  
+  #user-stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

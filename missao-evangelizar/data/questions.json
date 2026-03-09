@@ -1,0 +1,82 @@
+{
+  "missions": [
+    {
+      "title": "Catequista",
+      "questions": [
+        {
+          "question": "Quem é Jesus Cristo?",
+          "answers": [
+            { "text": "Filho de Deus", "correct": true },
+            { "text": "Um profeta", "correct": false },
+            { "text": "Um rei", "correct": false },
+            { "text": "Um anjo", "correct": false }
+          ]
+        },
+        {
+          "question": "Quantos sacramentos existem na Igreja Católica?",
+          "answers": [
+            { "text": "7", "correct": true },
+            { "text": "5", "correct": false },
+            { "text": "10", "correct": false },
+            { "text": "3", "correct": false }
+          ]
+        },
+        {
+          "question": "Quem foi o primeiro Papa?",
+          "answers": [
+            { "text": "São Pedro", "correct": true },
+            { "text": "São Paulo", "correct": false },
+            { "text": "São João", "correct": false },
+            { "text": "São Lucas", "correct": false }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Missionário",
+      "questions": [
+        {
+          "question": "Qual é o maior mandamento?",
+          "answers": [
+            { "text": "Amar a Deus sobre todas as coisas", "correct": true },
+            { "text": "Não matar", "correct": false },
+            { "text": "Honrar pai e mãe", "correct": false },
+            { "text": "Não roubar", "correct": false }
+          ]
+        },
+        {
+          "question": "O que significa 'Ave Maria'?",
+          "answers": [
+            { "text": "Saudação a Maria", "correct": true },
+            { "text": "Oração do Pai Nosso", "correct": false },
+            { "text": "Credo", "correct": false },
+            { "text": "Glória", "correct": false }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Evangelizador",
+      "questions": [
+        {
+          "question": "Quem escreveu grande parte das cartas do Novo Testamento?",
+          "answers": [
+            { "text": "São Paulo", "correct": true },
+            { "text": "São Pedro", "correct": false },
+            { "text": "São Mateus", "correct": false },
+            { "text": "São Marcos", "correct": false }
+          ]
+        },
+        {
+          "question": "Qual sacramento é chamado de 'porta da vida'?",
+          "answers": [
+            { "text": "Batismo", "correct": true },
+            { "text": "Eucaristia", "correct": false },
+            { "text": "Confissão", "correct": false },
+            { "text": "Crisma", "correct": false }
+          ]
+        }
+      ]
+    }
+  ]
+}
